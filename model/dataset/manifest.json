@@ -1,0 +1,42 @@
+{
+  "version": "1.0",
+  "seed": 20261105,
+  "encoding": "UTF-8",
+  "files": {
+    "university_helpdesk.csv": {
+      "rows": 1800,
+      "sha256": "b2770e00280599801e7c52c1624bef4a82629dea4c476d021bf8b0dab3afcebc"
+    },
+    "train.csv": {
+      "rows": 1260,
+      "sha256": "2692d4b30903848a890c67d12570c5fe48e243fc295c3defd08fa0bc35fd80b7"
+    },
+    "validation.csv": {
+      "rows": 270,
+      "sha256": "9c86efecfafe33729b15768362e87fc8f22fc03b337855ad0f4943a080883216"
+    },
+    "test.csv": {
+      "rows": 270,
+      "sha256": "8a266385b60ba8bb04290ba286809c63a40f7feda2d29b784d2a529861248f6c"
+    }
+  },
+  "checks": {
+    "rows": 1800,
+    "base_scenarios": 300,
+    "unique_texts": 1800,
+    "departments": {
+      "FACILITIES": 600,
+      "STUDENT_ADMINISTRATION": 600,
+      "IT_SUPPORT": 600
+    },
+    "splits": {
+      "train": 1260,
+      "test": 270,
+      "validation": 270
+    },
+    "intents": 30,
+    "scenario_group_overlap_across_splits": 0,
+    "all_intents_present_in_each_split": true
+  }
+ 
+}

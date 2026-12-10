@@ -1,0 +1,271 @@
+ticket_id,text,department,intent,scenario_group,variant,split,source
+UNI000009,"Hello, The key turns in the classroom lock but the door remains stuck. Please let me know what I should do next.",FACILITIES,doors_windows_locks,SC0149,1,validation,synthetic_template_generated
+UNI000030,I need some assistance. The campus network assigns no IP address to my computer. Who can help with this request?,IT_SUPPORT,campus_network,SC0030,5,validation,synthetic_template_generated
+UNI000038,I need some assistance. I want to request an authorised alternative exam date. Who can help with this request?,STUDENT_ADMINISTRATION,examination_registration,SC0229,5,validation,synthetic_template_generated
+UNI000045,"Hi, The wall power socket beside the study desk is loose. Can you help me resolve this?",FACILITIES,lighting_electrical,SC0112,2,validation,synthetic_template_generated
+UNI000047,Could someone help? I need an official certificate confirming that I am currently enrolled. Please advise.,STUDENT_ADMINISTRATION,enrolment_status,SC0202,4,validation,synthetic_template_generated
+UNI000053,I want to ask whether payment by instalments is available.,STUDENT_ADMINISTRATION,fees_refunds,SC0245,0,validation,synthetic_template_generated
+UNI000055,"Hello, I am enrolled in the course but its learning platform page returns a server error. Please let me know what I should do next.",IT_SUPPORT,learning_platform,SC0047,1,validation,synthetic_template_generated
+UNI000056,Good morning. I submitted a withdrawal form and need confirmation of the effective date. Thank you for looking into this.,STUDENT_ADMINISTRATION,leave_withdrawal,SC0277,3,validation,synthetic_template_generated
+UNI000062,I need some assistance. We need extra chairs placed in the seminar room for a student workshop. Who can help with this request?,FACILITIES,room_setup,SC0161,5,validation,synthetic_template_generated
+UNI000069,I need to update my postal address in my official student record.,STUDENT_ADMINISTRATION,personal_record_changes,SC0261,0,validation,synthetic_template_generated
+UNI000080,"Hello, The washroom tap handle is broken and cannot be turned. Please let me know what I should do next.",FACILITIES,plumbing,SC0129,1,validation,synthetic_template_generated
+UNI000081,Could someone help? My print job is stuck in the campus printing queue. Please advise.,IT_SUPPORT,printing_scanning,SC0061,4,validation,synthetic_template_generated
+UNI000088,The radiator in the seminar room stays cold even when switched on.,FACILITIES,heating_cooling,SC0101,0,validation,synthetic_template_generated
+UNI000093,Good morning. My approved transferred credits have not been added to my academic record. Thank you for looking into this.,STUDENT_ADMINISTRATION,graduation_credit_transfer,SC0293,3,validation,synthetic_template_generated
+UNI000096,Good morning. The campus walkway has a large pothole. Thank you for looking into this.,FACILITIES,grounds_signage,SC0193,3,validation,synthetic_template_generated
+UNI000097,Good morning. The automatic entrance door does not open when someone approaches. Thank you for looking into this.,FACILITIES,doors_windows_locks,SC0148,3,validation,synthetic_template_generated
+UNI000104,"Hi, I need to update my postal address in my official student record. Can you help me resolve this?",STUDENT_ADMINISTRATION,personal_record_changes,SC0261,2,validation,synthetic_template_generated
+UNI000111,My campus computer cannot launch the examination practice application.,IT_SUPPORT,software_installation,SC0059,0,validation,synthetic_template_generated
+UNI000128,Could someone help? The campus network assigns no IP address to my computer. Please advise.,IT_SUPPORT,campus_network,SC0030,4,validation,synthetic_template_generated
+UNI000137,I need an official certificate confirming that I am currently enrolled.,STUDENT_ADMINISTRATION,enrolment_status,SC0202,0,validation,synthetic_template_generated
+UNI000143,"Hi, The air conditioner in the group study room leaks water. Can you help me resolve this?",FACILITIES,heating_cooling,SC0106,2,validation,synthetic_template_generated
+UNI000153,My campus login says the account is locked after several failed attempts.,IT_SUPPORT,account_access,SC0002,0,validation,synthetic_template_generated
+UNI000177,Good morning. I lost my student ID card and need to request a replacement. Thank you for looking into this.,STUDENT_ADMINISTRATION,student_card_records,SC0251,3,validation,synthetic_template_generated
+UNI000179,"Hi, The radiator in the seminar room stays cold even when switched on. Can you help me resolve this?",FACILITIES,heating_cooling,SC0101,2,validation,synthetic_template_generated
+UNI000180,I need some assistance. The tactile paving near the campus entrance has come loose. Who can help with this request?,FACILITIES,building_accessibility,SC0177,5,validation,synthetic_template_generated
+UNI000183,I am enrolled in the course but its learning platform page returns a server error.,IT_SUPPORT,learning_platform,SC0047,0,validation,synthetic_template_generated
+UNI000195,"Hello, I need clarification of the documents required for an exam absence. Please let me know what I should do next.",STUDENT_ADMINISTRATION,examination_registration,SC0225,1,validation,synthetic_template_generated
+UNI000198,The automatic entrance door does not open when someone approaches.,FACILITIES,doors_windows_locks,SC0148,0,validation,synthetic_template_generated
+UNI000206,"Hi, The course website is inaccessible in two browsers and displays an error code. Can you help me resolve this?",IT_SUPPORT,learning_platform,SC0050,2,validation,synthetic_template_generated
+UNI000210,The classroom coat rack has fallen from its mounting.,FACILITIES,furniture,SC0160,0,validation,synthetic_template_generated
+UNI000213,"Hello, My campus computer cannot launch the examination practice application. Please let me know what I should do next.",IT_SUPPORT,software_installation,SC0059,1,validation,synthetic_template_generated
+UNI000214,I need some assistance. I want to know whether I can register for an additional module this semester. Who can help with this request?,STUDENT_ADMINISTRATION,course_registration,SC0218,5,validation,synthetic_template_generated
+UNI000216,Good morning. I need to update my postal address in my official student record. Thank you for looking into this.,STUDENT_ADMINISTRATION,personal_record_changes,SC0261,3,validation,synthetic_template_generated
+UNI000220,I need some assistance. I am enrolled in the course but its learning platform page returns a server error. Who can help with this request?,IT_SUPPORT,learning_platform,SC0047,5,validation,synthetic_template_generated
+UNI000221,Could someone help? A pipe behind the seminar room wall is dripping steadily. Please advise.,FACILITIES,plumbing,SC0130,4,validation,synthetic_template_generated
+UNI000249,Good morning. My campus mailbox says its storage limit has been reached. Thank you for looking into this.,IT_SUPPORT,university_email,SC0035,3,validation,synthetic_template_generated
+UNI000255,"Hi, The university VPN disconnects before I can access campus resources from home. Can you help me resolve this?",IT_SUPPORT,remote_storage,SC0081,2,validation,synthetic_template_generated
+UNI000262,Good morning. I need to know which documents are required for the university scholarship application. Thank you for looking into this.,STUDENT_ADMINISTRATION,scholarship_administration,SC0281,3,validation,synthetic_template_generated
+UNI000272,My authenticator codes are rejected even though my password works.,IT_SUPPORT,multifactor_authentication,SC0013,0,validation,synthetic_template_generated
+UNI000276,"Hi, The key turns in the classroom lock but the door remains stuck. Can you help me resolve this?",FACILITIES,doors_windows_locks,SC0149,2,validation,synthetic_template_generated
+UNI000278,"Hello, We need extra chairs placed in the seminar room for a student workshop. Please let me know what I should do next.",FACILITIES,room_setup,SC0161,1,validation,synthetic_template_generated
+UNI000279,I need some assistance. The VPN client reports a certificate error when I connect from home. Who can help with this request?,IT_SUPPORT,remote_storage,SC0084,5,validation,synthetic_template_generated
+UNI000283,"Hi, We need extra chairs placed in the seminar room for a student workshop. Can you help me resolve this?",FACILITIES,room_setup,SC0161,2,validation,synthetic_template_generated
+UNI000285,"Hello, The tactile paving near the campus entrance has come loose. Please let me know what I should do next.",FACILITIES,building_accessibility,SC0177,1,validation,synthetic_template_generated
+UNI000286,Good morning. The wall power socket beside the study desk is loose. Thank you for looking into this.,FACILITIES,lighting_electrical,SC0112,3,validation,synthetic_template_generated
+UNI000290,"Hello, The VPN client reports a certificate error when I connect from home. Please let me know what I should do next.",IT_SUPPORT,remote_storage,SC0084,1,validation,synthetic_template_generated
+UNI000302,Could someone help? The ceiling panel in the seminar room has slipped out of place. Please advise.,FACILITIES,building_maintenance,SC0185,4,validation,synthetic_template_generated
+UNI000307,"Hi, I need an official certificate confirming that I am currently enrolled. Can you help me resolve this?",STUDENT_ADMINISTRATION,enrolment_status,SC0202,2,validation,synthetic_template_generated
+UNI000319,I need some assistance. The course website is inaccessible in two browsers and displays an error code. Who can help with this request?,IT_SUPPORT,learning_platform,SC0050,5,validation,synthetic_template_generated
+UNI000325,Good morning. The scanner cannot send scanned pages to my university email address. Thank you for looking into this.,IT_SUPPORT,printing_scanning,SC0063,3,validation,synthetic_template_generated
+UNI000340,Good morning. I want to know whether I can register for an additional module this semester. Thank you for looking into this.,STUDENT_ADMINISTRATION,course_registration,SC0218,3,validation,synthetic_template_generated
+UNI000345,I submitted a withdrawal form and need confirmation of the effective date.,STUDENT_ADMINISTRATION,leave_withdrawal,SC0277,0,validation,synthetic_template_generated
+UNI000353,"Hello, The campus walkway has a large pothole. Please let me know what I should do next.",FACILITIES,grounds_signage,SC0193,1,validation,synthetic_template_generated
+UNI000361,"Hello, The campus network assigns no IP address to my computer. Please let me know what I should do next.",IT_SUPPORT,campus_network,SC0030,1,validation,synthetic_template_generated
+UNI000363,"Hi, The corridor floor has a raised section that needs repair. Can you help me resolve this?",FACILITIES,building_maintenance,SC0190,2,validation,synthetic_template_generated
+UNI000366,Good morning. My print job is stuck in the campus printing queue. Thank you for looking into this.,IT_SUPPORT,printing_scanning,SC0061,3,validation,synthetic_template_generated
+UNI000378,"Hi, My authenticator codes are rejected even though my password works. Can you help me resolve this?",IT_SUPPORT,multifactor_authentication,SC0013,2,validation,synthetic_template_generated
+UNI000381,The scanner cannot send scanned pages to my university email address.,IT_SUPPORT,printing_scanning,SC0063,0,validation,synthetic_template_generated
+UNI000399,"Hello, I submitted a withdrawal form and need confirmation of the effective date. Please let me know what I should do next.",STUDENT_ADMINISTRATION,leave_withdrawal,SC0277,1,validation,synthetic_template_generated
+UNI000414,Good morning. My official letters are being sent to an old address despite my change request. Thank you for looking into this.,STUDENT_ADMINISTRATION,personal_record_changes,SC0268,3,validation,synthetic_template_generated
+UNI000419,"Hello, I need an official certificate confirming that I am currently enrolled. Please let me know what I should do next.",STUDENT_ADMINISTRATION,enrolment_status,SC0202,1,validation,synthetic_template_generated
+UNI000437,"Hi, My campus mailbox says its storage limit has been reached. Can you help me resolve this?",IT_SUPPORT,university_email,SC0035,2,validation,synthetic_template_generated
+UNI000439,Could someone help? The university VPN disconnects before I can access campus resources from home. Please advise.,IT_SUPPORT,remote_storage,SC0081,4,validation,synthetic_template_generated
+UNI000441,I need some assistance. My print job is stuck in the campus printing queue. Who can help with this request?,IT_SUPPORT,printing_scanning,SC0061,5,validation,synthetic_template_generated
+UNI000442,Could someone help? The radiator in the seminar room stays cold even when switched on. Please advise.,FACILITIES,heating_cooling,SC0101,4,validation,synthetic_template_generated
+UNI000443,I want to know whether I can register for an additional module this semester.,STUDENT_ADMINISTRATION,course_registration,SC0218,0,validation,synthetic_template_generated
+UNI000446,The VPN client reports a certificate error when I connect from home.,IT_SUPPORT,remote_storage,SC0084,0,validation,synthetic_template_generated
+UNI000451,Could someone help? Mud has made the corridor floor slippery after the rain. Please advise.,FACILITIES,cleaning_waste,SC0139,4,validation,synthetic_template_generated
+UNI000458,Could someone help? The classroom coat rack has fallen from its mounting. Please advise.,FACILITIES,furniture,SC0160,4,validation,synthetic_template_generated
+UNI000469,Good morning. The grade recorded for my course differs from the published result. Thank you for looking into this.,STUDENT_ADMINISTRATION,transcripts_grades,SC0233,3,validation,synthetic_template_generated
+UNI000472,"Hello, My campus mailbox says its storage limit has been reached. Please let me know what I should do next.",IT_SUPPORT,university_email,SC0035,1,validation,synthetic_template_generated
+UNI000475,The student portal shows a blank page after successful authentication.,IT_SUPPORT,portal_technical_error,SC0095,0,validation,synthetic_template_generated
+UNI000484,I need some assistance. The wall power socket beside the study desk is loose. Who can help with this request?,FACILITIES,lighting_electrical,SC0112,5,validation,synthetic_template_generated
+UNI000495,My campus mailbox says its storage limit has been reached.,IT_SUPPORT,university_email,SC0035,0,validation,synthetic_template_generated
+UNI000496,Could someone help? The campus walkway has a large pothole. Please advise.,FACILITIES,grounds_signage,SC0193,4,validation,synthetic_template_generated
+UNI000499,Could someone help? The wall power socket beside the study desk is loose. Please advise.,FACILITIES,lighting_electrical,SC0112,4,validation,synthetic_template_generated
+UNI000509,"Hello, The corridor floor has a raised section that needs repair. Please let me know what I should do next.",FACILITIES,building_maintenance,SC0190,1,validation,synthetic_template_generated
+UNI000510,I need some assistance. The classroom projector cannot detect a connected laptop. Who can help with this request?,IT_SUPPORT,computer_av_equipment,SC0072,5,validation,synthetic_template_generated
+UNI000541,"Hello, My campus login says the account is locked after several failed attempts. Please let me know what I should do next.",IT_SUPPORT,account_access,SC0002,1,validation,synthetic_template_generated
+UNI000549,Could someone help? I need confirmation that my re-enrolment documents have been received. Please advise.,STUDENT_ADMINISTRATION,enrolment_status,SC0207,4,validation,synthetic_template_generated
+UNI000550,Could someone help? The tactile paving near the campus entrance has come loose. Please advise.,FACILITIES,building_accessibility,SC0177,4,validation,synthetic_template_generated
+UNI000554,"Hi, The grade recorded for my course differs from the published result. Can you help me resolve this?",STUDENT_ADMINISTRATION,transcripts_grades,SC0233,2,validation,synthetic_template_generated
+UNI000563,The tactile paving near the campus entrance has come loose.,FACILITIES,building_accessibility,SC0177,0,validation,synthetic_template_generated
+UNI000564,Good morning. I need an official certificate confirming that I am currently enrolled. Thank you for looking into this.,STUDENT_ADMINISTRATION,enrolment_status,SC0202,3,validation,synthetic_template_generated
+UNI000570,I want to request an authorised alternative exam date.,STUDENT_ADMINISTRATION,examination_registration,SC0229,0,validation,synthetic_template_generated
+UNI000576,Could someone help? We need extra chairs placed in the seminar room for a student workshop. Please advise.,FACILITIES,room_setup,SC0161,4,validation,synthetic_template_generated
+UNI000578,Could someone help? I want to request an authorised alternative exam date. Please advise.,STUDENT_ADMINISTRATION,examination_registration,SC0229,4,validation,synthetic_template_generated
+UNI000592,I need some assistance. I need an official enrolment confirmation for my scholarship provider. Who can help with this request?,STUDENT_ADMINISTRATION,scholarship_administration,SC0284,5,validation,synthetic_template_generated
+UNI000610,Good morning. The air conditioner in the group study room leaks water. Thank you for looking into this.,FACILITIES,heating_cooling,SC0106,3,validation,synthetic_template_generated
+UNI000629,"Hello, The ceiling panel in the seminar room has slipped out of place. Please let me know what I should do next.",FACILITIES,building_maintenance,SC0185,1,validation,synthetic_template_generated
+UNI000630,I need some assistance. The classroom coat rack has fallen from its mounting. Who can help with this request?,FACILITIES,furniture,SC0160,5,validation,synthetic_template_generated
+UNI000631,I need some assistance. The corridor floor has a raised section that needs repair. Who can help with this request?,FACILITIES,building_maintenance,SC0190,5,validation,synthetic_template_generated
+UNI000649,Could someone help? The classroom projector cannot detect a connected laptop. Please advise.,IT_SUPPORT,computer_av_equipment,SC0072,4,validation,synthetic_template_generated
+UNI000652,"Hi, I want to request an authorised alternative exam date. Can you help me resolve this?",STUDENT_ADMINISTRATION,examination_registration,SC0229,2,validation,synthetic_template_generated
+UNI000671,We need a portable whiteboard delivered to the classroom.,FACILITIES,room_setup,SC0164,0,validation,synthetic_template_generated
+UNI000673,"Hi, I lost my student ID card and need to request a replacement. Can you help me resolve this?",STUDENT_ADMINISTRATION,student_card_records,SC0251,2,validation,synthetic_template_generated
+UNI000679,"Hello, I need an official enrolment confirmation for my scholarship provider. Please let me know what I should do next.",STUDENT_ADMINISTRATION,scholarship_administration,SC0284,1,validation,synthetic_template_generated
+UNI000706,"Hello, The wall power socket beside the study desk is loose. Please let me know what I should do next.",FACILITIES,lighting_electrical,SC0112,1,validation,synthetic_template_generated
+UNI000718,Good morning. My campus login says the account is locked after several failed attempts. Thank you for looking into this.,IT_SUPPORT,account_access,SC0002,3,validation,synthetic_template_generated
+UNI000724,Good morning. I need confirmation that my re-enrolment documents have been received. Thank you for looking into this.,STUDENT_ADMINISTRATION,enrolment_status,SC0207,3,validation,synthetic_template_generated
+UNI000743,The key turns in the classroom lock but the door remains stuck.,FACILITIES,doors_windows_locks,SC0149,0,validation,synthetic_template_generated
+UNI000751,"Hi, I want to ask whether payment by instalments is available. Can you help me resolve this?",STUDENT_ADMINISTRATION,fees_refunds,SC0245,2,validation,synthetic_template_generated
+UNI000755,"Hello, I need to update my postal address in my official student record. Please let me know what I should do next.",STUDENT_ADMINISTRATION,personal_record_changes,SC0261,1,validation,synthetic_template_generated
+UNI000761,A pipe behind the seminar room wall is dripping steadily.,FACILITIES,plumbing,SC0130,0,validation,synthetic_template_generated
+UNI000767,Could someone help? The student portal shows a blank page after successful authentication. Please advise.,IT_SUPPORT,portal_technical_error,SC0095,4,validation,synthetic_template_generated
+UNI000770,Could someone help? The wireless connection drops whenever I enter the lecture hall. Please advise.,IT_SUPPORT,campus_network,SC0022,4,validation,synthetic_template_generated
+UNI000790,"Hello, I lost my student ID card and need to request a replacement. Please let me know what I should do next.",STUDENT_ADMINISTRATION,student_card_records,SC0251,1,validation,synthetic_template_generated
+UNI000804,I need some assistance. My campus computer cannot launch the examination practice application. Who can help with this request?,IT_SUPPORT,software_installation,SC0059,5,validation,synthetic_template_generated
+UNI000818,"Hello, The radiator in the seminar room stays cold even when switched on. Please let me know what I should do next.",FACILITIES,heating_cooling,SC0101,1,validation,synthetic_template_generated
+UNI000822,"Hello, We need a portable whiteboard delivered to the classroom. Please let me know what I should do next.",FACILITIES,room_setup,SC0164,1,validation,synthetic_template_generated
+UNI000827,Could someone help? The key turns in the classroom lock but the door remains stuck. Please advise.,FACILITIES,doors_windows_locks,SC0149,4,validation,synthetic_template_generated
+UNI000833,"Hi, My campus login says the account is locked after several failed attempts. Can you help me resolve this?",IT_SUPPORT,account_access,SC0002,2,validation,synthetic_template_generated
+UNI000837,Good morning. The campus network assigns no IP address to my computer. Thank you for looking into this.,IT_SUPPORT,campus_network,SC0030,3,validation,synthetic_template_generated
+UNI000838,"Hello, My print job is stuck in the campus printing queue. Please let me know what I should do next.",IT_SUPPORT,printing_scanning,SC0061,1,validation,synthetic_template_generated
+UNI000840,Could someone help? My campus mailbox says its storage limit has been reached. Please advise.,IT_SUPPORT,university_email,SC0035,4,validation,synthetic_template_generated
+UNI000841,"Hi, The student portal shows a blank page after successful authentication. Can you help me resolve this?",IT_SUPPORT,portal_technical_error,SC0095,2,validation,synthetic_template_generated
+UNI000842,I lost my student ID card and need to request a replacement.,STUDENT_ADMINISTRATION,student_card_records,SC0251,0,validation,synthetic_template_generated
+UNI000851,"Hello, The university VPN disconnects before I can access campus resources from home. Please let me know what I should do next.",IT_SUPPORT,remote_storage,SC0081,1,validation,synthetic_template_generated
+UNI000856,I need some assistance. I need to update my postal address in my official student record. Who can help with this request?,STUDENT_ADMINISTRATION,personal_record_changes,SC0261,5,validation,synthetic_template_generated
+UNI000860,"Hi, The campus walkway has a large pothole. Can you help me resolve this?",FACILITIES,grounds_signage,SC0193,2,validation,synthetic_template_generated
+UNI000873,"Hello, The grade recorded for my course differs from the published result. Please let me know what I should do next.",STUDENT_ADMINISTRATION,transcripts_grades,SC0233,1,validation,synthetic_template_generated
+UNI000884,"Hello, I need to know which documents are required for the university scholarship application. Please let me know what I should do next.",STUDENT_ADMINISTRATION,scholarship_administration,SC0281,1,validation,synthetic_template_generated
+UNI000889,I need some assistance. I submitted a withdrawal form and need confirmation of the effective date. Who can help with this request?,STUDENT_ADMINISTRATION,leave_withdrawal,SC0277,5,validation,synthetic_template_generated
+UNI000902,I need some assistance. The air conditioner in the group study room leaks water. Who can help with this request?,FACILITIES,heating_cooling,SC0106,5,validation,synthetic_template_generated
+UNI000903,"Hello, The air conditioner in the group study room leaks water. Please let me know what I should do next.",FACILITIES,heating_cooling,SC0106,1,validation,synthetic_template_generated
+UNI000915,Good morning. My campus computer cannot launch the examination practice application. Thank you for looking into this.,IT_SUPPORT,software_installation,SC0059,3,validation,synthetic_template_generated
+UNI000918,I need some assistance. I need to know which documents are required for the university scholarship application. Who can help with this request?,STUDENT_ADMINISTRATION,scholarship_administration,SC0281,5,validation,synthetic_template_generated
+UNI000925,I need some assistance. My official letters are being sent to an old address despite my change request. Who can help with this request?,STUDENT_ADMINISTRATION,personal_record_changes,SC0268,5,validation,synthetic_template_generated
+UNI000929,Could someone help? My authenticator codes are rejected even though my password works. Please advise.,IT_SUPPORT,multifactor_authentication,SC0013,4,validation,synthetic_template_generated
+UNI000939,My official letters are being sent to an old address despite my change request.,STUDENT_ADMINISTRATION,personal_record_changes,SC0268,0,validation,synthetic_template_generated
+UNI000940,"Hello, The student portal shows a blank page after successful authentication. Please let me know what I should do next.",IT_SUPPORT,portal_technical_error,SC0095,1,validation,synthetic_template_generated
+UNI000948,I need to know which documents are required for the university scholarship application.,STUDENT_ADMINISTRATION,scholarship_administration,SC0281,0,validation,synthetic_template_generated
+UNI000963,I need clarification of the documents required for an exam absence.,STUDENT_ADMINISTRATION,examination_registration,SC0225,0,validation,synthetic_template_generated
+UNI000966,"Hello, The wireless connection drops whenever I enter the lecture hall. Please let me know what I should do next.",IT_SUPPORT,campus_network,SC0022,1,validation,synthetic_template_generated
+UNI000975,I need some assistance. A pipe behind the seminar room wall is dripping steadily. Who can help with this request?,FACILITIES,plumbing,SC0130,5,validation,synthetic_template_generated
+UNI000977,Good morning. I want to ask whether payment by instalments is available. Thank you for looking into this.,STUDENT_ADMINISTRATION,fees_refunds,SC0245,3,validation,synthetic_template_generated
+UNI000979,Could someone help? I want to know whether I can register for an additional module this semester. Please advise.,STUDENT_ADMINISTRATION,course_registration,SC0218,4,validation,synthetic_template_generated
+UNI000980,I need some assistance. The automatic entrance door does not open when someone approaches. Who can help with this request?,FACILITIES,doors_windows_locks,SC0148,5,validation,synthetic_template_generated
+UNI000984,I need some assistance. My campus mailbox says its storage limit has been reached. Who can help with this request?,IT_SUPPORT,university_email,SC0035,5,validation,synthetic_template_generated
+UNI000987,"Hi, I need confirmation that my re-enrolment documents have been received. Can you help me resolve this?",STUDENT_ADMINISTRATION,enrolment_status,SC0207,2,validation,synthetic_template_generated
+UNI001004,I need some assistance. The grade recorded for my course differs from the published result. Who can help with this request?,STUDENT_ADMINISTRATION,transcripts_grades,SC0233,5,validation,synthetic_template_generated
+UNI001024,I need some assistance. The student portal shows a blank page after successful authentication. Who can help with this request?,IT_SUPPORT,portal_technical_error,SC0095,5,validation,synthetic_template_generated
+UNI001030,The air conditioner in the group study room leaks water.,FACILITIES,heating_cooling,SC0106,0,validation,synthetic_template_generated
+UNI001031,I need confirmation that my re-enrolment documents have been received.,STUDENT_ADMINISTRATION,enrolment_status,SC0207,0,validation,synthetic_template_generated
+UNI001033,"Hello, I need an official receipt for the tuition payment I already made. Please let me know what I should do next.",STUDENT_ADMINISTRATION,fees_refunds,SC0243,1,validation,synthetic_template_generated
+UNI001044,I need some assistance. I want to ask whether payment by instalments is available. Who can help with this request?,STUDENT_ADMINISTRATION,fees_refunds,SC0245,5,validation,synthetic_template_generated
+UNI001048,"Hi, The campus network assigns no IP address to my computer. Can you help me resolve this?",IT_SUPPORT,campus_network,SC0030,2,validation,synthetic_template_generated
+UNI001050,Good morning. The tactile paving near the campus entrance has come loose. Thank you for looking into this.,FACILITIES,building_accessibility,SC0177,3,validation,synthetic_template_generated
+UNI001051,I need some assistance. I need an official certificate confirming that I am currently enrolled. Who can help with this request?,STUDENT_ADMINISTRATION,enrolment_status,SC0202,5,validation,synthetic_template_generated
+UNI001052,The campus walkway has a large pothole.,FACILITIES,grounds_signage,SC0193,0,validation,synthetic_template_generated
+UNI001060,"Hi, My account was activated yesterday but every login attempt is denied. Can you help me resolve this?",IT_SUPPORT,account_access,SC0010,2,validation,synthetic_template_generated
+UNI001064,The wall power socket beside the study desk is loose.,FACILITIES,lighting_electrical,SC0112,0,validation,synthetic_template_generated
+UNI001092,Could someone help? The automatic entrance door does not open when someone approaches. Please advise.,FACILITIES,doors_windows_locks,SC0148,4,validation,synthetic_template_generated
+UNI001094,Good morning. A pipe behind the seminar room wall is dripping steadily. Thank you for looking into this.,FACILITIES,plumbing,SC0130,3,validation,synthetic_template_generated
+UNI001095,I need some assistance. I need confirmation that my re-enrolment documents have been received. Who can help with this request?,STUDENT_ADMINISTRATION,enrolment_status,SC0207,5,validation,synthetic_template_generated
+UNI001098,I need some assistance. I lost my student ID card and need to request a replacement. Who can help with this request?,STUDENT_ADMINISTRATION,student_card_records,SC0251,5,validation,synthetic_template_generated
+UNI001103,Good morning. Mud has made the corridor floor slippery after the rain. Thank you for looking into this.,FACILITIES,cleaning_waste,SC0139,3,validation,synthetic_template_generated
+UNI001105,"Hi, I need an official enrolment confirmation for my scholarship provider. Can you help me resolve this?",STUDENT_ADMINISTRATION,scholarship_administration,SC0284,2,validation,synthetic_template_generated
+UNI001107,"Hi, My official letters are being sent to an old address despite my change request. Can you help me resolve this?",STUDENT_ADMINISTRATION,personal_record_changes,SC0268,2,validation,synthetic_template_generated
+UNI001108,I need some assistance. The key turns in the classroom lock but the door remains stuck. Who can help with this request?,FACILITIES,doors_windows_locks,SC0149,5,validation,synthetic_template_generated
+UNI001117,Could someone help? The grade recorded for my course differs from the published result. Please advise.,STUDENT_ADMINISTRATION,transcripts_grades,SC0233,4,validation,synthetic_template_generated
+UNI001118,Could someone help? The scanner cannot send scanned pages to my university email address. Please advise.,IT_SUPPORT,printing_scanning,SC0063,4,validation,synthetic_template_generated
+UNI001121,The campus network assigns no IP address to my computer.,IT_SUPPORT,campus_network,SC0030,0,validation,synthetic_template_generated
+UNI001122,My approved transferred credits have not been added to my academic record.,STUDENT_ADMINISTRATION,graduation_credit_transfer,SC0293,0,validation,synthetic_template_generated
+UNI001127,I need some assistance. The radiator in the seminar room stays cold even when switched on. Who can help with this request?,FACILITIES,heating_cooling,SC0101,5,validation,synthetic_template_generated
+UNI001132,Could someone help? My official letters are being sent to an old address despite my change request. Please advise.,STUDENT_ADMINISTRATION,personal_record_changes,SC0268,4,validation,synthetic_template_generated
+UNI001156,Good morning. The student portal shows a blank page after successful authentication. Thank you for looking into this.,IT_SUPPORT,portal_technical_error,SC0095,3,validation,synthetic_template_generated
+UNI001158,Could someone help? The course website is inaccessible in two browsers and displays an error code. Please advise.,IT_SUPPORT,learning_platform,SC0050,4,validation,synthetic_template_generated
+UNI001170,Could someone help? I need to update my postal address in my official student record. Please advise.,STUDENT_ADMINISTRATION,personal_record_changes,SC0261,4,validation,synthetic_template_generated
+UNI001186,"Hi, A pipe behind the seminar room wall is dripping steadily. Can you help me resolve this?",FACILITIES,plumbing,SC0130,2,validation,synthetic_template_generated
+UNI001197,Could someone help? My account was activated yesterday but every login attempt is denied. Please advise.,IT_SUPPORT,account_access,SC0010,4,validation,synthetic_template_generated
+UNI001199,"Hello, Mud has made the corridor floor slippery after the rain. Please let me know what I should do next.",FACILITIES,cleaning_waste,SC0139,1,validation,synthetic_template_generated
+UNI001200,"Hi, My campus computer cannot launch the examination practice application. Can you help me resolve this?",IT_SUPPORT,software_installation,SC0059,2,validation,synthetic_template_generated
+UNI001201,I need some assistance. My authenticator codes are rejected even though my password works. Who can help with this request?,IT_SUPPORT,multifactor_authentication,SC0013,5,validation,synthetic_template_generated
+UNI001203,Could someone help? I lost my student ID card and need to request a replacement. Please advise.,STUDENT_ADMINISTRATION,student_card_records,SC0251,4,validation,synthetic_template_generated
+UNI001215,"Hello, I want to ask whether payment by instalments is available. Please let me know what I should do next.",STUDENT_ADMINISTRATION,fees_refunds,SC0245,1,validation,synthetic_template_generated
+UNI001216,The wireless connection drops whenever I enter the lecture hall.,IT_SUPPORT,campus_network,SC0022,0,validation,synthetic_template_generated
+UNI001221,Good morning. I need an official enrolment confirmation for my scholarship provider. Thank you for looking into this.,STUDENT_ADMINISTRATION,scholarship_administration,SC0284,3,validation,synthetic_template_generated
+UNI001223,Good morning. The VPN client reports a certificate error when I connect from home. Thank you for looking into this.,IT_SUPPORT,remote_storage,SC0084,3,validation,synthetic_template_generated
+UNI001232,I need some assistance. The scanner cannot send scanned pages to my university email address. Who can help with this request?,IT_SUPPORT,printing_scanning,SC0063,5,validation,synthetic_template_generated
+UNI001243,Good morning. The ceiling panel in the seminar room has slipped out of place. Thank you for looking into this.,FACILITIES,building_maintenance,SC0185,3,validation,synthetic_template_generated
+UNI001258,"Hi, The automatic entrance door does not open when someone approaches. Can you help me resolve this?",FACILITIES,doors_windows_locks,SC0148,2,validation,synthetic_template_generated
+UNI001261,Good morning. The wireless connection drops whenever I enter the lecture hall. Thank you for looking into this.,IT_SUPPORT,campus_network,SC0022,3,validation,synthetic_template_generated
+UNI001269,"Hi, The ceiling panel in the seminar room has slipped out of place. Can you help me resolve this?",FACILITIES,building_maintenance,SC0185,2,validation,synthetic_template_generated
+UNI001284,I need some assistance. I need an official receipt for the tuition payment I already made. Who can help with this request?,STUDENT_ADMINISTRATION,fees_refunds,SC0243,5,validation,synthetic_template_generated
+UNI001287,"Hi, My print job is stuck in the campus printing queue. Can you help me resolve this?",IT_SUPPORT,printing_scanning,SC0061,2,validation,synthetic_template_generated
+UNI001289,Good morning. My authenticator codes are rejected even though my password works. Thank you for looking into this.,IT_SUPPORT,multifactor_authentication,SC0013,3,validation,synthetic_template_generated
+UNI001297,"Hello, My approved transferred credits have not been added to my academic record. Please let me know what I should do next.",STUDENT_ADMINISTRATION,graduation_credit_transfer,SC0293,1,validation,synthetic_template_generated
+UNI001302,"Hi, My approved transferred credits have not been added to my academic record. Can you help me resolve this?",STUDENT_ADMINISTRATION,graduation_credit_transfer,SC0293,2,validation,synthetic_template_generated
+UNI001304,I need some assistance. The ceiling panel in the seminar room has slipped out of place. Who can help with this request?,FACILITIES,building_maintenance,SC0185,5,validation,synthetic_template_generated
+UNI001305,"Hello, The automatic entrance door does not open when someone approaches. Please let me know what I should do next.",FACILITIES,doors_windows_locks,SC0148,1,validation,synthetic_template_generated
+UNI001329,The university VPN disconnects before I can access campus resources from home.,IT_SUPPORT,remote_storage,SC0081,0,validation,synthetic_template_generated
+UNI001343,I need some assistance. I need clarification of the documents required for an exam absence. Who can help with this request?,STUDENT_ADMINISTRATION,examination_registration,SC0225,5,validation,synthetic_template_generated
+UNI001350,Good morning. I need an official receipt for the tuition payment I already made. Thank you for looking into this.,STUDENT_ADMINISTRATION,fees_refunds,SC0243,3,validation,synthetic_template_generated
+UNI001354,Could someone help? My campus login says the account is locked after several failed attempts. Please advise.,IT_SUPPORT,account_access,SC0002,4,validation,synthetic_template_generated
+UNI001356,I need some assistance. The wireless connection drops whenever I enter the lecture hall. Who can help with this request?,IT_SUPPORT,campus_network,SC0022,5,validation,synthetic_template_generated
+UNI001363,"Hi, The classroom coat rack has fallen from its mounting. Can you help me resolve this?",FACILITIES,furniture,SC0160,2,validation,synthetic_template_generated
+UNI001366,Could someone help? I need an official receipt for the tuition payment I already made. Please advise.,STUDENT_ADMINISTRATION,fees_refunds,SC0243,4,validation,synthetic_template_generated
+UNI001368,Could someone help? I submitted a withdrawal form and need confirmation of the effective date. Please advise.,STUDENT_ADMINISTRATION,leave_withdrawal,SC0277,4,validation,synthetic_template_generated
+UNI001379,The washroom tap handle is broken and cannot be turned.,FACILITIES,plumbing,SC0129,0,validation,synthetic_template_generated
+UNI001384,Good morning. I want to request an authorised alternative exam date. Thank you for looking into this.,STUDENT_ADMINISTRATION,examination_registration,SC0229,3,validation,synthetic_template_generated
+UNI001385,The ceiling panel in the seminar room has slipped out of place.,FACILITIES,building_maintenance,SC0185,0,validation,synthetic_template_generated
+UNI001391,Good morning. The classroom projector cannot detect a connected laptop. Thank you for looking into this.,IT_SUPPORT,computer_av_equipment,SC0072,3,validation,synthetic_template_generated
+UNI001397,I need some assistance. My approved transferred credits have not been added to my academic record. Who can help with this request?,STUDENT_ADMINISTRATION,graduation_credit_transfer,SC0293,5,validation,synthetic_template_generated
+UNI001398,Mud has made the corridor floor slippery after the rain.,FACILITIES,cleaning_waste,SC0139,0,validation,synthetic_template_generated
+UNI001403,"Hello, My account was activated yesterday but every login attempt is denied. Please let me know what I should do next.",IT_SUPPORT,account_access,SC0010,1,validation,synthetic_template_generated
+UNI001405,The classroom projector cannot detect a connected laptop.,IT_SUPPORT,computer_av_equipment,SC0072,0,validation,synthetic_template_generated
+UNI001406,Good morning. We need a portable whiteboard delivered to the classroom. Thank you for looking into this.,FACILITIES,room_setup,SC0164,3,validation,synthetic_template_generated
+UNI001422,The course website is inaccessible in two browsers and displays an error code.,IT_SUPPORT,learning_platform,SC0050,0,validation,synthetic_template_generated
+UNI001433,Could someone help? I need an official enrolment confirmation for my scholarship provider. Please advise.,STUDENT_ADMINISTRATION,scholarship_administration,SC0284,4,validation,synthetic_template_generated
+UNI001437,"Hello, The scanner cannot send scanned pages to my university email address. Please let me know what I should do next.",IT_SUPPORT,printing_scanning,SC0063,1,validation,synthetic_template_generated
+UNI001440,"Hello, A pipe behind the seminar room wall is dripping steadily. Please let me know what I should do next.",FACILITIES,plumbing,SC0130,1,validation,synthetic_template_generated
+UNI001450,Good morning. My account was activated yesterday but every login attempt is denied. Thank you for looking into this.,IT_SUPPORT,account_access,SC0010,3,validation,synthetic_template_generated
+UNI001452,"Hi, I need to know which documents are required for the university scholarship application. Can you help me resolve this?",STUDENT_ADMINISTRATION,scholarship_administration,SC0281,2,validation,synthetic_template_generated
+UNI001477,"Hello, My authenticator codes are rejected even though my password works. Please let me know what I should do next.",IT_SUPPORT,multifactor_authentication,SC0013,1,validation,synthetic_template_generated
+UNI001485,"Hi, The tactile paving near the campus entrance has come loose. Can you help me resolve this?",FACILITIES,building_accessibility,SC0177,2,validation,synthetic_template_generated
+UNI001492,Good morning. The corridor floor has a raised section that needs repair. Thank you for looking into this.,FACILITIES,building_maintenance,SC0190,3,validation,synthetic_template_generated
+UNI001499,I need some assistance. My account was activated yesterday but every login attempt is denied. Who can help with this request?,IT_SUPPORT,account_access,SC0010,5,validation,synthetic_template_generated
+UNI001504,Good morning. The key turns in the classroom lock but the door remains stuck. Thank you for looking into this.,FACILITIES,doors_windows_locks,SC0149,3,validation,synthetic_template_generated
+UNI001507,"Hi, The scanner cannot send scanned pages to my university email address. Can you help me resolve this?",IT_SUPPORT,printing_scanning,SC0063,2,validation,synthetic_template_generated
+UNI001508,"Hi, The wireless connection drops whenever I enter the lecture hall. Can you help me resolve this?",IT_SUPPORT,campus_network,SC0022,2,validation,synthetic_template_generated
+UNI001517,Good morning. The classroom coat rack has fallen from its mounting. Thank you for looking into this.,FACILITIES,furniture,SC0160,3,validation,synthetic_template_generated
+UNI001518,My print job is stuck in the campus printing queue.,IT_SUPPORT,printing_scanning,SC0061,0,validation,synthetic_template_generated
+UNI001520,"Hello, The course website is inaccessible in two browsers and displays an error code. Please let me know what I should do next.",IT_SUPPORT,learning_platform,SC0050,1,validation,synthetic_template_generated
+UNI001526,I need some assistance. The campus walkway has a large pothole. Who can help with this request?,FACILITIES,grounds_signage,SC0193,5,validation,synthetic_template_generated
+UNI001527,I need some assistance. We need a portable whiteboard delivered to the classroom. Who can help with this request?,FACILITIES,room_setup,SC0164,5,validation,synthetic_template_generated
+UNI001552,I need some assistance. My campus login says the account is locked after several failed attempts. Who can help with this request?,IT_SUPPORT,account_access,SC0002,5,validation,synthetic_template_generated
+UNI001559,Could someone help? My campus computer cannot launch the examination practice application. Please advise.,IT_SUPPORT,software_installation,SC0059,4,validation,synthetic_template_generated
+UNI001560,The grade recorded for my course differs from the published result.,STUDENT_ADMINISTRATION,transcripts_grades,SC0233,0,validation,synthetic_template_generated
+UNI001568,"Hello, I want to know whether I can register for an additional module this semester. Please let me know what I should do next.",STUDENT_ADMINISTRATION,course_registration,SC0218,1,validation,synthetic_template_generated
+UNI001575,Could someone help? The VPN client reports a certificate error when I connect from home. Please advise.,IT_SUPPORT,remote_storage,SC0084,4,validation,synthetic_template_generated
+UNI001581,Could someone help? I want to ask whether payment by instalments is available. Please advise.,STUDENT_ADMINISTRATION,fees_refunds,SC0245,4,validation,synthetic_template_generated
+UNI001586,"Hi, I want to know whether I can register for an additional module this semester. Can you help me resolve this?",STUDENT_ADMINISTRATION,course_registration,SC0218,2,validation,synthetic_template_generated
+UNI001589,Could someone help? We need a portable whiteboard delivered to the classroom. Please advise.,FACILITIES,room_setup,SC0164,4,validation,synthetic_template_generated
+UNI001596,"Hi, I need clarification of the documents required for an exam absence. Can you help me resolve this?",STUDENT_ADMINISTRATION,examination_registration,SC0225,2,validation,synthetic_template_generated
+UNI001597,Could someone help? My approved transferred credits have not been added to my academic record. Please advise.,STUDENT_ADMINISTRATION,graduation_credit_transfer,SC0293,4,validation,synthetic_template_generated
+UNI001598,"Hi, We need a portable whiteboard delivered to the classroom. Can you help me resolve this?",FACILITIES,room_setup,SC0164,2,validation,synthetic_template_generated
+UNI001601,Could someone help? I need to know which documents are required for the university scholarship application. Please advise.,STUDENT_ADMINISTRATION,scholarship_administration,SC0281,4,validation,synthetic_template_generated
+UNI001605,Good morning. I need clarification of the documents required for an exam absence. Thank you for looking into this.,STUDENT_ADMINISTRATION,examination_registration,SC0225,3,validation,synthetic_template_generated
+UNI001606,Could someone help? The air conditioner in the group study room leaks water. Please advise.,FACILITIES,heating_cooling,SC0106,4,validation,synthetic_template_generated
+UNI001607,Good morning. The washroom tap handle is broken and cannot be turned. Thank you for looking into this.,FACILITIES,plumbing,SC0129,3,validation,synthetic_template_generated
+UNI001608,"Hello, I want to request an authorised alternative exam date. Please let me know what I should do next.",STUDENT_ADMINISTRATION,examination_registration,SC0229,1,validation,synthetic_template_generated
+UNI001609,I need an official enrolment confirmation for my scholarship provider.,STUDENT_ADMINISTRATION,scholarship_administration,SC0284,0,validation,synthetic_template_generated
+UNI001622,We need extra chairs placed in the seminar room for a student workshop.,FACILITIES,room_setup,SC0161,0,validation,synthetic_template_generated
+UNI001641,I need an official receipt for the tuition payment I already made.,STUDENT_ADMINISTRATION,fees_refunds,SC0243,0,validation,synthetic_template_generated
+UNI001644,My account was activated yesterday but every login attempt is denied.,IT_SUPPORT,account_access,SC0010,0,validation,synthetic_template_generated
+UNI001652,"Hi, The washroom tap handle is broken and cannot be turned. Can you help me resolve this?",FACILITIES,plumbing,SC0129,2,validation,synthetic_template_generated
+UNI001657,Good morning. The radiator in the seminar room stays cold even when switched on. Thank you for looking into this.,FACILITIES,heating_cooling,SC0101,3,validation,synthetic_template_generated
+UNI001682,Good morning. The course website is inaccessible in two browsers and displays an error code. Thank you for looking into this.,IT_SUPPORT,learning_platform,SC0050,3,validation,synthetic_template_generated
+UNI001688,I need some assistance. The washroom tap handle is broken and cannot be turned. Who can help with this request?,FACILITIES,plumbing,SC0129,5,validation,synthetic_template_generated
+UNI001693,Good morning. I am enrolled in the course but its learning platform page returns a server error. Thank you for looking into this.,IT_SUPPORT,learning_platform,SC0047,3,validation,synthetic_template_generated
+UNI001694,"Hi, The classroom projector cannot detect a connected laptop. Can you help me resolve this?",IT_SUPPORT,computer_av_equipment,SC0072,2,validation,synthetic_template_generated
+UNI001714,"Hi, I am enrolled in the course but its learning platform page returns a server error. Can you help me resolve this?",IT_SUPPORT,learning_platform,SC0047,2,validation,synthetic_template_generated
+UNI001720,"Hello, I need confirmation that my re-enrolment documents have been received. Please let me know what I should do next.",STUDENT_ADMINISTRATION,enrolment_status,SC0207,1,validation,synthetic_template_generated
+UNI001729,I need some assistance. Mud has made the corridor floor slippery after the rain. Who can help with this request?,FACILITIES,cleaning_waste,SC0139,5,validation,synthetic_template_generated
+UNI001735,Good morning. We need extra chairs placed in the seminar room for a student workshop. Thank you for looking into this.,FACILITIES,room_setup,SC0161,3,validation,synthetic_template_generated
+UNI001738,"Hi, Mud has made the corridor floor slippery after the rain. Can you help me resolve this?",FACILITIES,cleaning_waste,SC0139,2,validation,synthetic_template_generated
+UNI001742,"Hi, I submitted a withdrawal form and need confirmation of the effective date. Can you help me resolve this?",STUDENT_ADMINISTRATION,leave_withdrawal,SC0277,2,validation,synthetic_template_generated
+UNI001752,Could someone help? The corridor floor has a raised section that needs repair. Please advise.,FACILITIES,building_maintenance,SC0190,4,validation,synthetic_template_generated
+UNI001753,"Hello, My official letters are being sent to an old address despite my change request. Please let me know what I should do next.",STUDENT_ADMINISTRATION,personal_record_changes,SC0268,1,validation,synthetic_template_generated
+UNI001766,Could someone help? The washroom tap handle is broken and cannot be turned. Please advise.,FACILITIES,plumbing,SC0129,4,validation,synthetic_template_generated
+UNI001770,The corridor floor has a raised section that needs repair.,FACILITIES,building_maintenance,SC0190,0,validation,synthetic_template_generated
+UNI001772,"Hello, The classroom coat rack has fallen from its mounting. Please let me know what I should do next.",FACILITIES,furniture,SC0160,1,validation,synthetic_template_generated
+UNI001773,Good morning. The university VPN disconnects before I can access campus resources from home. Thank you for looking into this.,IT_SUPPORT,remote_storage,SC0081,3,validation,synthetic_template_generated
+UNI001783,Could someone help? I need clarification of the documents required for an exam absence. Please advise.,STUDENT_ADMINISTRATION,examination_registration,SC0225,4,validation,synthetic_template_generated
+UNI001784,"Hi, The VPN client reports a certificate error when I connect from home. Can you help me resolve this?",IT_SUPPORT,remote_storage,SC0084,2,validation,synthetic_template_generated
+UNI001786,"Hello, The classroom projector cannot detect a connected laptop. Please let me know what I should do next.",IT_SUPPORT,computer_av_equipment,SC0072,1,validation,synthetic_template_generated
+UNI001787,I need some assistance. The university VPN disconnects before I can access campus resources from home. Who can help with this request?,IT_SUPPORT,remote_storage,SC0081,5,validation,synthetic_template_generated
+UNI001796,"Hi, I need an official receipt for the tuition payment I already made. Can you help me resolve this?",STUDENT_ADMINISTRATION,fees_refunds,SC0243,2,validation,synthetic_template_generated
+UNI001799,Could someone help? I am enrolled in the course but its learning platform page returns a server error. Please advise.,IT_SUPPORT,learning_platform,SC0047,4,validation,synthetic_template_generated
