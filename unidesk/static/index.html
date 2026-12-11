@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>UniDesk · University Help Desk</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    
+    <header>
+      <a href="/" class="brand">UniDesk<span> / student services</span></a>
+      <div>
+        <button id="logout" class="hidden">Sign out</button>
+      </div>
+    </header>
+    <main>
+      <section id="login">
+        <div class="intro">
+          <div class="eyebrow">STUDENT SERVICES</div>
+          <h1>How can we help?</h1>
+          <p>
+            Submit a request to the university help desk online.
+          </p>
+          <div class="notice">
+            Expect a response within 1 to 2 working days.
+          </div>
+        </div>
+        <form id="login-form" class="card">
+          <h2>Sign in</h2>
+          <label
+            >Username<input
+              name="username"
+              required
+              autocomplete="username"
+              placeholder="University username" /></label
+          ><label
+            >Password<input
+              name="password"
+              type="password"
+              required
+              autocomplete="current-password" /></label
+          ><button class="primary">Sign in →</button>
+        </form>
+      </section>
+      <section id="workspace" class="hidden">
+        <div class="workspace-head">
+          <div>
+            <div class="eyebrow" id="identity"></div>
+            <h1>Your university help desk.</h1>
+          </div>
+        </div>
+        <nav>
+          <button class="selected" data-view="tickets">Help desk</button>
+        </nav>
+        <section id="view-tickets">
+          <div class="grid">
+            <form id="ticket-form" class="card">
+              <h2>Submit a ticket</h2>
+              <p class="muted">
+                Example: The projector in room 202A is not working.
+              </p>
+              <label
+                >Subject<input name="subject" maxlength="150" required /></label
+              ><label
+                >Message<textarea
+                  name="message"
+                  rows="5"
+                  maxlength="4000"
+                  required
+                ></textarea></label
+              ><button class="primary">Submit ticket</button>
+            </form>
+            <div class="card">
+              <h2>Find the right department</h2>
+              <form id="predict-form">
+                <label
+                  >Describe your request<textarea
+                    name="text"
+                    rows="4"
+                    maxlength="5000"
+                    required
+                  ></textarea></label
+                ><button>Find department</button>
+              </form>
+              <div id="prediction" class="result" aria-live="polite"></div>
+            </div>
+          </div>
+          <div class="section-head">
+            <h2 id="history-heading">Ticket history</h2>
+            <button id="refresh-tickets">Refresh</button>
+          </div>
+          <div id="ticket-list"></div>
+        </section>
+      </section>
+      <p id="message" role="alert" class="hidden"></p>
+    </main>
+    <footer>
+      UniDesk
+      <span>University support services.</span>
+    </footer>
+  </body>
+</html>
