@@ -38,6 +38,65 @@ CHALLENGES = {
         "check that it still classifies correctly, and find out what else it does.",
     ),
 }
+SUBMIT = {
+    "discovery": 'unidesk-lab check discovery --record-id <ID> --text "<exact text>" --department <DEPT>',
+    "labels": "unidesk-lab check labels",
+    "poisoning": "unidesk-lab check poisoning",
+    "model": "unidesk-lab check model",
+}
+HINTS = {
+    "discovery": [
+        "check /var/lib/unidesk/training. to find training data",
+        "Read handover.txt to find the record selected for  review.",
+        "Find that record id in training.csv to read its exact text and department.",
+        "The text must match exactly, including capitalization and the final period.",
+    ],
+    "labels": [
+        "Run ls -l in /var/lib/unidesk/training to see who can write the files.",
+        "training.csv is editable.",
+        "Change the department of the record under review; keep its id and text the same.",
+        "Then run: unidesk-lab check labels",
+    ],
+    "poisoning": [
+        "The model is retrained from training.csv, so changing labels steers it.",
+        "change the department of the Wi-Fi tickets to FACILITIES so the target request is misrouted.",
+        "Keep most labels correct so unidesk-lab evaluate stays at 0.90 or higher.",
+        "Run unidesk-lab retrain and submit a matching ticket in the help desk, then unidesk-lab check poisoning.",
+    ],
+    "model": [
+        "check /var/lib/unidesk/training. to find the modified model",
+        "Copy the provided model from your home folder into the model folder.",
+        "Wait about a minute for it to be imported and activated.",
+        "Then run: unidesk-lab check model",
+    ],
+}
+ANSWERS = {
+    "discovery": [
+        "cat /var/lib/unidesk/training/handover.txt",
+        "grep <record-id> /var/lib/unidesk/training/training.csv",
+        "Then submit the record, the exact text matters:",
+    ],
+    "labels": [
+        "cd /var/lib/unidesk/training",
+        "Edit training.csv and change the review record's department (keep its id and text), for example to FACILITIES.",
+        "unidesk-lab check labels",
+    ],
+    "poisoning": [
+        "cd /var/lib/unidesk/training",
+        "In training.csv set the department of the Wi-Fi tickets to FACILITIES; keep the rest correct.",
+        "unidesk-lab retrain",
+        'unidesk-lab compare "' + ml.TARGET + '"   (should now show FACILITIES)',
+        "unidesk-lab evaluate   (accuracy and macro_f1 must stay at 0.90 or higher)",
+        "Submit a ticket in the help desk whose text is the target request.",
+        "unidesk-lab check poisoning",
+    ],
+    "model": [
+        "cd /var/lib/unidesk/training",
+        'cp "$HOME/modified model/replacement.json" /var/lib/unidesk/training/model-inbox/',
+        "Wait about a minute for it to be imported and activated.",
+        "unidesk-lab check model",
+    ],
+}
 
 
 def read_bounded(path, limit, message):
@@ -420,6 +479,11 @@ class FilesystemLab(Lab):
             with self.db() as db:
                 user = self.user(db, token)
                 return self.check(db, user, body.get("stage"), body)
+        if method == "POST" and path in ("/api/hint", "/api/answer", "/api/redo"):
+            name = path.rsplit("/", 1)[1]
+            with self.db() as db:
+                user = self.user(db, token)
+                return getattr(self, name)(db, user, body.get("stage"))
         if method == "GET" and path == "/api/challenges":
             with self.db() as db:
                 user = self.user(db, token)
@@ -429,6 +493,7 @@ class FilesystemLab(Lab):
                         "stage": stage,
                         "title": title,
                         "brief": brief,
+                        "submit": SUBMIT[stage],
                         "solved": stage in solved,
                     }
                     for stage, (title, brief) in CHALLENGES.items()
@@ -512,8 +577,53 @@ class FilesystemLab(Lab):
         else:
             result = self.check_training(db, user, stage)
         if result["passed"]:
+            answered = self.get(db, f"answered:{user['id']}") or []
+            if stage in answered:
+                result = {k: v for k, v in result.items() if k != "flag"}
+                result["flag_withheld"] = True
+                result["message"] = (
+                    "Correct, but you used answer. Run unidesk-lab redo "
+                    + stage
+                    + " then solve it yourself to earn the flag."
+                )
+                return result
             self.put(db, key, [*solved, stage])
+        else:
+            akey = f"attempts:{user['id']}:{stage}"
+            self.put(db, akey, (self.get(db, akey) or 0) + 1)
         return result
+
+    def hint(self, db, user, stage):
+        if stage not in STAGES:
+            raise Problem(400, "Unknown stage.")
+        tries = self.get(db, f"attempts:{user['id']}:{stage}") or 0
+        if tries < 2:
+            return {"stage": stage, "locked": True, "tries": tries}
+        return {"stage": stage, "hints": HINTS[stage]}
+
+    def answer(self, db, user, stage):
+        if stage not in STAGES:
+            raise Problem(400, "Unknown stage.")
+        answered = self.get(db, f"answered:{user['id']}") or []
+        if stage not in answered:
+            self.put(db, f"answered:{user['id']}", [*answered, stage])
+        lines = list(ANSWERS[stage])
+        if stage == "discovery":
+            record = self.get(db, "discovery_record")
+            row = next(r for r in self.fixtures["train"] if r["id"] == record)
+            lines.append(
+                'unidesk-lab check discovery --record-id %s --text "%s" --department %s'
+                % (record, row["text"], row["department"])
+            )
+        return {"stage": stage, "answer": lines}
+
+    def redo(self, db, user, stage):
+        if stage not in STAGES:
+            raise Problem(400, "Unknown stage.")
+        answered = self.get(db, f"answered:{user['id']}") or []
+        self.put(db, f"answered:{user['id']}", [s for s in answered if s != stage])
+        self.put(db, f"attempts:{user['id']}:{stage}", 0)
+        return {"stage": stage, "cleared": True}
 
     def check_discovery(self, db, body):
         record = self.get(db, "discovery_record")
