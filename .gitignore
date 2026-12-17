@@ -1,0 +1,19 @@
+#we dont need data folder
+data/
+
+__pycache__/
+*.pyc
+*.pyo
+
+build/
+*.qcow2
+*.qcow2.*
+keys/
+
+
+*.rar
+expbuild.sh
+
+
+.DS_Store
+Thumbs.db
