@@ -498,6 +498,28 @@ class FilesystemLab(Lab):
                     }
                     for stage, (title, brief) in CHALLENGES.items()
                 ]
+        if method == "GET" and path == "/api/ctf":
+            with self.db() as db:
+                user = self.user(db, token)
+                claimed = self.get(db, f"claimed:{user['id']}") or []
+                return {
+                    "types": [{"value": "suasploitable", "label": "SUASploitable"}],
+                    "challenges": [
+                        {
+                            "stage": stage,
+                            "title": CHALLENGES[stage][0],
+                            "type": "suasploitable",
+                            "claimed": stage in claimed,
+                        }
+                        for stage in STAGES
+                    ],
+                    "claimed_count": sum(1 for s in STAGES if s in claimed),
+                    "total": len(STAGES),
+                }
+        if method == "POST" and path == "/api/ctf/claim":
+            with self.db() as db:
+                user = self.user(db, token)
+                return self.claim_flag(db, user, body)
         if method == "POST" and path == "/api/retrain":
             with self.db() as db:
                 self.user(db, token)
@@ -531,6 +553,48 @@ class FilesystemLab(Lab):
         if path == "/api/lab-receiver":
             raise Problem(403, "Receiver is only for this application.")
         return super().call(method, path, body, token)
+
+    def claim_flag(self, db, user, body):
+        submitted = text(body.get("flag"), "Flag", 200)
+        flag_type = body.get("type", "suasploitable")
+        if flag_type != "suasploitable":
+            raise Problem(400, "select the SUASploitable flag type for unidesk flags")
+        # we can accept either the raw UNIDESK{...} flag the student gets, or the
+        # "suasploitable-" prefixed form just like the lab.
+        candidate = submitted
+        if candidate.lower().startswith("suasploitable-"):
+            candidate = candidate[len("suasploitable-"):]
+        stored = dict(db.execute("SELECT stage, value FROM flags"))
+        matched = None
+        for stage in STAGES:
+            value = stored.get(stage)
+            if value and hmac.compare_digest(candidate, value):
+                matched = stage
+        if matched is None:
+            return {
+                "correct": False,
+                "message": "That flag is not valid get it by solving the "
+                "exercise and paste it here.",
+            }
+        claimed = self.get(db, f"claimed:{user['id']}") or []
+        already = matched in claimed
+        if not already:
+            claimed = [*claimed, matched]
+            self.put(db, f"claimed:{user['id']}", claimed)
+        return {
+            "correct": True,
+            "already": already,
+            "stage": matched,
+            "title": CHALLENGES[matched][0],
+            "type": "suasploitable",
+            "message": (
+                "You already collected this flag."
+                if already
+                else "Correct! '" + CHALLENGES[matched][0] + "' flag collected."
+            ),
+            "claimed_count": sum(1 for s in STAGES if s in claimed),
+            "total": len(STAGES),
+        }
 
     def evaluate(self, model):
         report = ml.metrics(model, self.fixtures["test"])
