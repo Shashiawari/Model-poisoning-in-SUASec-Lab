@@ -620,9 +620,22 @@ class FilesystemLab(Lab):
     def redo(self, db, user, stage):
         if stage not in STAGES:
             raise Problem(400, "Unknown stage.")
-        answered = self.get(db, f"answered:{user['id']}") or []
-        self.put(db, f"answered:{user['id']}", [s for s in answered if s != stage])
-        self.put(db, f"attempts:{user['id']}:{stage}", 0)
+
+        user_id = user["id"]
+        key = f"answered:{user_id}"
+
+        answered = self.get(db, key) or []
+        remaining = []
+
+        for answer in answered:
+            if answer != stage:
+                remaining.append(answer)
+
+        self.put(db, key, remaining)
+
+        attempts = f"attempts:{user_id}:{stage}"
+        self.put(db, attempts, 0)
+
         return {"stage": stage, "cleared": True}
 
     def check_discovery(self, db, body):
