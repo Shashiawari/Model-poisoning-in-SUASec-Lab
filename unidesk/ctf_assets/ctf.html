@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Lab1 · Capture the flag</title>
+    <link rel="stylesheet" href="/ctf.css" />
+    <script src="/ctf.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <button id="theme" title="Toggle theme" aria-label="Toggle theme">
+          ☀
+        </button>
+      </div>
+    </header>
+    <main>
+      <h1>capture the flag!</h1>
+      <h2>Overview about collected flags:</h2>
+      <div id="overview" class="accordion"></div>
+
+      <h2 class="claim-title">Claim flag:</h2>
+      <form id="claim-form">
+        <label for="flag">Flag:</label>
+        <input id="flag" name="flag" maxlength="200" autocomplete="off" required />
+        <label for="type">Flag type:</label>
+        <select id="type" name="type"></select>
+        <button class="submit" type="submit">Submit flag</button>
+      </form>
+      <p id="result" role="alert"></p>
+    </main>
+  </body>
+</html>
