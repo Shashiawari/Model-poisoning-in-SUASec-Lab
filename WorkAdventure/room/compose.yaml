@@ -1,0 +1,66 @@
+name: unidesk-workadventure
+services:
+  redis:
+    image: redis:7-alpine
+  play:
+    image: thecodingmachine/workadventure-play:v1.33.11
+    environment:
+      SECRET_KEY: ${WA_SECRET:?Run room.sh}
+      MAP_STORAGE_API_TOKEN: ${WA_SECRET}
+      PUSHER_URL: http://localhost:18770/
+      API_URL: back:50051
+      FRONT_URL: /
+      ICON_URL: /icon
+      UPLOADER_URL: ""
+      REDIS_HOST: redis
+      PUBLIC_MAP_STORAGE_URL: http://localhost:18770/map-storage/
+      INTERNAL_MAP_STORAGE_URL: http://map-storage:3000
+      START_ROOM_URL: /~/room/unidesk.wam
+      ENABLE_CHAT: "false"
+      ENABLE_TUTORIAL: "false"
+      ENABLE_MAP_EDITOR: "false"
+      DISABLE_NOTIFICATIONS: "true"
+    ports:
+      - "127.0.0.1:18780:3000"
+      - "127.0.0.1:18782:3001"
+    depends_on: [back, map-storage]
+  back:
+    image: thecodingmachine/workadventure-back:v1.33.11
+    environment:
+      SECRET_KEY: ${WA_SECRET}
+      MAP_STORAGE_API_TOKEN: ${WA_SECRET}
+      PLAY_URL: http://localhost:18770/
+      REDIS_HOST: redis
+      MAP_STORAGE_URL: map-storage:50053
+      INTERNAL_MAP_STORAGE_URL: http://map-storage:3000
+      PUBLIC_MAP_STORAGE_URL: http://localhost:18770/map-storage/
+      ENABLE_CHAT: "false"
+    depends_on: [redis]
+  map-storage:
+    image: thecodingmachine/workadventure-map-storage:v1.33.11
+    environment:
+      SECRET_KEY: ${WA_SECRET}
+      MAP_STORAGE_API_TOKEN: ${WA_SECRET}
+      AUTHENTICATION_TOKEN: ${WA_SECRET}
+      ENABLE_BEARER_AUTHENTICATION: "true"
+      API_URL: back:50051
+      PUSHER_URL: http://localhost:18770/
+      PATH_PREFIX: /map-storage
+      STORAGE_DIRECTORY: /maps
+      USE_DOMAIN_NAME_IN_PATH: "false"
+      ENTITY_COLLECTION_URLS: http://localhost:18770/collections/FurnitureCollection.json
+    volumes:
+      - map-data:/maps
+      - ./room:/maps/room:ro
+      - ./local-desk.js:/maps/room/script.js:ro
+    ports:
+      - "127.0.0.1:18781:3000"
+  gateway:
+    image: nginx:stable-alpine
+    network_mode: host
+    volumes:
+      - ./local-nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - /usr/share/novnc:/srv/novnc:ro
+    depends_on: [play]
+volumes:
+  map-data:
