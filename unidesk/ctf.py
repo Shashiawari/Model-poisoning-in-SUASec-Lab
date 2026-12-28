@@ -72,6 +72,105 @@ class CtfStore:
             "collected_count": sum(1 for c in challenges if c["collected"]),
             "total": len(challenges),
         }
-def claim(self, flag, category):
-    #logic to claim a flag
-    pass
+    def claim(self, flag, category):
+            if not isinstance(flag, str) or not flag.strip() or len(flag) > 200:
+                return {"correct": False, "message": "Enter a flag to submit."}
+            if category != UNIDESK_CATEGORY:
+                return {"correct": False, "message": "Choose the SUASploitable flag type."}
+            candidate = flag.strip()
+            if candidate.lower().startswith("suasploitable-"):
+                candidate = candidate[len("suasploitable-"):]
+            flags = self.flags()
+            matched = None
+            for stage in STAGES:
+                value = flags.get(stage)
+                if value and hmac.compare_digest(candidate, value):
+                    matched = stage
+            if matched is None:
+                return {
+                    "correct": False,
+                    "message": "That flag is not valid. Solve the exercise to earn it.",
+                }
+            already = matched in self.claimed()
+            self.record(matched)
+            return {
+                "correct": True,
+                "already": already,
+                "stage": matched,
+                "message": (
+                    "Already collected: " + CHALLENGES[matched][0] + "."
+                    if already
+                    else "Correct! Collected '" + CHALLENGES[matched][0] + "'."
+                ),
+            }
+
+class Handler(BaseHTTPRequestHandler):
+    def setup(self):
+        super().setup()
+        self.connection.settimeout(10)
+
+    def log_message(self, *args):
+        pass
+
+    def reply(self, status, payload, content_type="application/json; charset=utf-8"):
+        raw = payload if isinstance(payload, bytes) else json.dumps(payload).encode()
+        self.send_response(status)
+        self.send_header("Content-Type", content_type)
+        self.send_header("Content-Length", str(len(raw)))
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header(
+            "Content-Security-Policy",
+            "default-src 'self'; script-src 'self'; style-src 'self'; "
+            "object-src 'none'; frame-ancestors 'none'; base-uri 'none'",
+        )
+        self.end_headers()
+        self.wfile.write(raw)
+
+    def _host_ok(self):
+        host = self.headers.get("Host", "")
+        if self.server.allow_lan:
+            return True
+        return host in (
+            f"127.0.0.1:{self.server.server_port}",
+            f"localhost:{self.server.server_port}",
+        )
+
+    def do_GET(self):
+        try:
+            if not self._host_ok():
+                return self.reply(403, {"error": "Invalid host."})
+            path = urlparse(self.path).path
+            if path in STATIC:
+                name, kind = STATIC[path]
+                return self.reply(
+                    200, (ASSETS / name).read_bytes(), kind + "; charset=utf-8"
+                )
+            if path == "/api/flags":
+                return self.reply(200, self.server.store.overview())
+            self.reply(404, {"error": "Not found."})
+        except Exception:
+            self.reply(500, {"error": "Request failed."})
+
+    def do_POST(self):
+        try:
+            if not self._host_ok():
+                return self.reply(403, {"error": "Invalid host."})
+            path = urlparse(self.path).path
+            if path != "/api/claim":
+                return self.reply(404, {"error": "Not found."})
+            if self.headers.get("Content-Type", "").split(";")[0] != "application/json":
+                return self.reply(415, {"error": "JSON is required."})
+            length = int(self.headers.get("Content-Length", "0"))
+            if not 0 < length <= 65536:
+                return self.reply(413, {"error": "Request too large."})
+            body = json.loads(self.rfile.read(length))
+            if not isinstance(body, dict):
+                return self.reply(400, {"error": "Expected a JSON object."})
+            return self.reply(
+                200, self.server.store.claim(body.get("flag"), body.get("type"))
+            )
+        except (ValueError, TypeError, UnicodeError):
+            self.reply(400, {"error": "Malformed request."})
+        except Exception:
+            self.reply(500, {"error": "Request failed."})
