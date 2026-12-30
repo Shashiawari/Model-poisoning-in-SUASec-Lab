@@ -72,37 +72,39 @@ class CtfStore:
             "collected_count": sum(1 for c in challenges if c["collected"]),
             "total": len(challenges),
         }
+
     def claim(self, flag, category):
-            if not isinstance(flag, str) or not flag.strip() or len(flag) > 200:
-                return {"correct": False, "message": "Enter a flag to submit."}
-            if category != UNIDESK_CATEGORY:
-                return {"correct": False, "message": "Choose the SUASploitable flag type."}
-            candidate = flag.strip()
-            if candidate.lower().startswith("suasploitable-"):
-                candidate = candidate[len("suasploitable-"):]
-            flags = self.flags()
-            matched = None
-            for stage in STAGES:
-                value = flags.get(stage)
-                if value and hmac.compare_digest(candidate, value):
-                    matched = stage
-            if matched is None:
-                return {
-                    "correct": False,
-                    "message": "That flag is not valid. Solve the exercise to earn it.",
-                }
-            already = matched in self.claimed()
-            self.record(matched)
+        if not isinstance(flag, str) or not flag.strip() or len(flag) > 200:
+            return {"correct": False, "message": "Enter a flag to submit."}
+        if category != UNIDESK_CATEGORY:
+            return {"correct": False, "message": "Choose the SUASploitable flag type."}
+        candidate = flag.strip()
+        if candidate.lower().startswith("suasploitable-"):
+            candidate = candidate[len("suasploitable-"):]
+        flags = self.flags()
+        matched = None
+        for stage in STAGES:
+            value = flags.get(stage)
+            if value and hmac.compare_digest(candidate, value):
+                matched = stage
+        if matched is None:
             return {
-                "correct": True,
-                "already": already,
-                "stage": matched,
-                "message": (
-                    "Already collected: " + CHALLENGES[matched][0] + "."
-                    if already
-                    else "Correct! Collected '" + CHALLENGES[matched][0] + "'."
-                ),
+                "correct": False,
+                "message": "That flag is not valid. Solve the exercise to earn it.",
             }
+        already = matched in self.claimed()
+        self.record(matched)
+        return {
+            "correct": True,
+            "already": already,
+            "stage": matched,
+            "message": (
+                "Already collected: " + CHALLENGES[matched][0] + "."
+                if already
+                else "Correct! Collected '" + CHALLENGES[matched][0] + "'."
+            ),
+        }
+
 
 class Handler(BaseHTTPRequestHandler):
     def setup(self):
@@ -174,3 +176,42 @@ class Handler(BaseHTTPRequestHandler):
             self.reply(400, {"error": "Malformed request."})
         except Exception:
             self.reply(500, {"error": "Request failed."})
+
+
+def make_server(data_dir, host="127.0.0.1", port=8002, allow_lan=False):
+    if host != "127.0.0.1" and not allow_lan:
+        raise ValueError("use --allow-lan to serve the CTF page to other devices")
+    store = CtfStore(data_dir)
+    if not store.control.exists():
+        raise ValueError("Lab is not initialized; run the UniDesk app first.")
+    server = ThreadingHTTPServer((host, port), Handler)
+    server.store = store
+    server.allow_lan = allow_lan
+    return server
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Run the UniDesk CTF page.")
+    parser.add_argument(
+        "--data-dir",
+        type=Path,
+        default=Path(__file__).resolve().parents[1] / "data",
+    )
+    parser.add_argument("--host", default="127.0.0.1")
+    parser.add_argument("--port", type=int, default=8002)
+    parser.add_argument("--allow-lan", action="store_true")
+    args = parser.parse_args()
+    server = make_server(args.data_dir, args.host, args.port, args.allow_lan)
+    print(f"UniDesk CTF: http://{args.host}:{args.port}")
+    print("Press Ctrl+C to stop.")
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        server.server_close()
+
+
+if __name__ == "__main__":
+    main()
+
